@@ -5,7 +5,7 @@ POST /question
 
 GET /question
 
-GET /question/id
+~~GET /question/id~~
 
 DET /question/id
 
