@@ -1,4 +1,5 @@
 
+## Question
 
 POST /question
 
@@ -14,6 +15,9 @@ PUT /question/id?action=skip
 
 PUT /question/id?action=answer
 
+
+## Answer
+
 GET /answer
 
 GET /answer/id
@@ -27,6 +31,8 @@ PUT /answer/id?action=skip
 PUT /answer/id?action=review
 
 
+## Review
+
 GET /review
 
 GET /review/id
@@ -39,6 +45,7 @@ PUT /answer/id?action=dislike
 
 PUT /answer/id?action=like
 
+## Me
 
 GET /me
 
