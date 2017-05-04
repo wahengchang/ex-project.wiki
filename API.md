@@ -20,6 +20,8 @@ GET /review
 GET /review/id
 DET /review/id
 PUT /review/id
+PUT /answer/id?action=dislike
+PUT /answer/id?action=like
 
 
 GET /me
