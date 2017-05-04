@@ -20,4 +20,11 @@ GET /review
 GET /review/id
 DET /review/id
 PUT /review/id
+
+
+GET /me
+GET /me/question
+GET /me/answer
+GET /me/review
+PUT /me
 ```
