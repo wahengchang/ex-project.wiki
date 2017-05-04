@@ -57,3 +57,12 @@ GET /me/review
 
 PUT /me
 
+
+## User
+
+POST /user/signup
+
+POST /user/login
+
+POST /user/logout
+
