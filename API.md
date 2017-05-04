@@ -16,4 +16,8 @@ PUT /answer/id?action=skip
 PUT /answer/id?action=review
 
 
+GET /review
+GET /review/id
+DET /review/id
+PUT /review/id
 ```
